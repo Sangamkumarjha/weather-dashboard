@@ -9,6 +9,10 @@ A modern, blazing-fast weather dashboard built with React, TypeScript, and Tailw
 
 ---
 
+## 🌐 Live Demo
+
+👉 https://weather-dashboard-sjha.vercel.app/
+
 ## ✨ Features
 
 ### 🌡️ **Real-Time Weather**
@@ -48,6 +52,30 @@ A modern, blazing-fast weather dashboard built with React, TypeScript, and Tailw
 
 ---
 
+## 🔗 API Integration
+
+- Open-Meteo API → https://open-meteo.com
+- Browser Geolocation API
+
+
+## ⚡ Performance Optimizations
+
+- React Query caching (staleTime, cacheTime)
+- Lazy loading for charts
+- Optimized API payload
+- Minimal re-renders
+
+---
+
+## 🛠️ Error Handling
+
+- API failure handling
+- Location permission fallback
+- Retry mechanism
+- User-friendly error UI
+
+---
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -58,14 +86,19 @@ A modern, blazing-fast weather dashboard built with React, TypeScript, and Tailw
 
 ```bash
 # Clone the repository
-git clone https://github.com/sangamkumarjha/nimbus-weather-dashboard.git
-cd nimbus-weather-dashboard
+git remote add origin https://github.com/Sangamkumarjha/weather-dashboard.git
+cd weather-dashboard
 
 # Install dependencies
 npm install
 
 # Start development server
 npm run dev
+
+
+
+
+## 📁 Project Structure
 
 
 nimbus-weather-dashboard/
